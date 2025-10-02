@@ -1,0 +1,40 @@
+
+/* Body style*/
+     body{
+         font-family: "Arial", "Sans-serif";
+         background-color: #d4d0d0;
+          color: #333;}
+       
+ /* Header style */
+    header{
+        background-color: #d10000;
+        color: white;
+        text-align: center;
+        padding: 20px;}
+
+/* Section styles */
+     section{
+         margin: 20px auto; margin-top: 20px auto; margin-top: 20px auto;
+        padding: 20px; border-radius: 5px; background-color: #fff; }
+/*Heading styles*/
+h2{
+    color: #4caf50; text-align: center; }
+/*Product styles*/
+.Products{ 
+    padding: 10px; max-width: 600px; border: 1px #ddd solid;
+    border-radius: 5px; margin-left: 1000px auto; margin-right: 10px auto; 
+}
+/*Product images styles*/
+img{
+ border-radius: 5px; margin-top: 20px auto; margin-bottom: 20px auto;
+}
+/*Email style marginal*/
+ .epost{
+    margin-bottom: 20px;}
+/*buttom design*/
+button{
+    background-color: #4caf50;color: #fff;padding: 5px; border-style: none; border-radius: 30px;
+}
+/*footer styles*/
+footer{
+    margin-top: 20px; padding: 20px; background-color: #000000; border-radius: 20px; box-shadow: inset; text-align: center; color: #fff;}
